@@ -5,3 +5,5 @@ The answer to the challenges put forth by collecting data on social platforms is
 
 # OBJECTIVE AND SCOPE
 The main aim of the project is to develop a social media analytics application which collect the social media feeds on a specified keyword in real time and analyzes of the sentiments of the data and provides aggregate results. This application shows the various analytical results of data collected the number of positive, negative and neutral feedback in timely basis. This application drill down the well-defined business module into simple statistical data which is available and usable for the common peoples (surface level analytics). It gives top influences of the current trends and also provides single dashboard to respond to people across various social platforms.
+
+# Screen Shot
